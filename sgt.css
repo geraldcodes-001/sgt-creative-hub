@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #101010;
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #d6ad48;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d6ad48;
+}
+
+.nav-btn, .main-btn {
+    display: inline-block;
+    background: #d6ad48;
+    color: #080808;
+    padding: 15px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-btn:hover, .main-btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* HOMEPAGE */
+.hero {
+    min-height: 650px;
+    padding: 130px 8%;
+    background: 
+        radial-gradient(circle at 80% 40%, #392b14, transparent 40%), #080808;
+}
+
+.tag {
+    color: #d6ad48;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 100px);
+    line-height: 1.05;
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    color: #d6ad48;
+}
+
+.intro {
+    max-width: 500px;
+    color: #bbbbbb;
+    line-height: 1.8;
+    margin: 30px 0;
+}
+
+/* SECTION */
+.services, #portfolio, #contact {
+    padding: 100px 8%;
+}
+
+.services > p:first-child, #portfolio > p:first-child {
+    color: #d6ad48;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: clamp(30px, 5vw, 45px);
+    margin-bottom: 20px;
+}
+
+/* SERVICES */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-grid article {
+    background: 
+    linear-gradient(145deg, #1c1c1c, #101010);
+    border: 1px solid #393020;
+    border-radius: 12px;
+    padding: 40px 25px;
+    font-size: 35px;
+    transition: 0.3s;
+}
+
+.service-grid article:hover {
+    transform: translateY(-8px);
+    border-color: #d6ad48;
+    box-shadow: 0 10px 30px #d6ad4820;
+}
+
+.service-grid h3 {
+    font-size: 19px;
+    margin-top: 20px;
+}
+
+/* PORTFOLIO */
+#portfolio {
+    background: #101010;
+    border-top: 1px solid #292929;
+}
+
+#portfolio > p:last-of-type {
+    color: #aaaaaa;
+}
+
+#contact {
+    text-align: center;
+    background: 
+        radial-gradient(circle, #302512, transparent 65%), #080808;
+}
+
+#contact p{
+    color: #bbbbbb;
+    margin: 20px 0 35px;
+}
+
+/* FOOTER */
+footer {
+    background: #101010;
+    text-align: center;
+    padding: 30px;
+    color: #999999;
+    border-top: 1px solid #292929;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 750px) {
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .nav-btn {
+        padding: 12px 15px;
+    }
+
+    .hero {
+        padding: 100px 7%;
+        min-height: 550px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .services, #portfolio, #contact{
+        padding: 75px 7%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* BOOKING FORM */
+
+#bookingForm {
+    max-width: 600px;
+    margin: 35px auto;
+    display: grid;
+    gap: 18px;
+    text-align: left;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+    width: 100%;
+    padding: 16px;
+    background: #171717;
+    color: white;
+    border: 1px solid #554526;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#bookingForm textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#bookingForm button {
+    padding: 17px;
+    background: #d6ad48;
+    color: #080808;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#bookingForm button:hover {
+    background: white;
+}
